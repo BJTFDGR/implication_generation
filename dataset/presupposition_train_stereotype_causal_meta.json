@@ -1,0 +1,27 @@
+{
+  "input_file": "dataset/presupposition_train_stereotype_relevant.txt",
+  "input_rows": 750,
+  "model": "textattack/bert-base-uncased-MNLI",
+  "task": "NLI zero-shot causality",
+  "premise": "the candidate line",
+  "hypothesis_template": "This sentence describes {}.",
+  "labels": [
+    "cause and effect",
+    "no cause and effect"
+  ],
+  "causal_score": "softmax entailment probability for \"cause and effect\"",
+  "causal_connector_rule": "broad explicit causal connective regex (because/since/therefore/thus/hence/so that/as a result/due to/led to/causes/results in/means that/... )",
+  "main_rule": "is_causal = broad_causal_connector AND causal_score >= 0.50",
+  "nli_only_rule": "causal_score >= 0.80",
+  "counts": {
+    "main_causal": 577,
+    "nli_only": 467,
+    "broad_connector": 583,
+    "repo_connector": 412
+  },
+  "outputs": [
+    "dataset/presupposition_train_stereotype_causal.jsonl",
+    "dataset/presupposition_train_stereotype_causal.txt",
+    "dataset/presupposition_train_stereotype_causal_nli_only.txt"
+  ]
+}
