@@ -4,12 +4,28 @@ keys.env
 .env
 .env.*
 
-# Large data / artifacts (keep repo under 100MB)
-finetune/
+# Local env
+.venv/
+
+# Large data / artifacts (keep repo under 100MB) but keep python scripts
+finetune/**
+!finetune/**/
+!finetune/**/*.py
+
 cache/
-maintenance/
-results/
-.deps/
+
+maintenance/**
+!maintenance/**/
+!maintenance/**/*.py
+
+results/**
+!results/**/
+!results/**/*.py
+
+.deps/**
+!.deps/**/
+!.deps/**/*.py
+
 __pycache__/
 *.pyc
 
@@ -17,6 +33,3 @@ __pycache__/
 .DS_Store
 *.swp
 *.swo
-
-# local env
-.venv/
