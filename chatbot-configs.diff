@@ -1,0 +1,11 @@
+--- recorded-deployment/assistant_config.json
++++ local/assistant_config.json
+@@ -6,7 +6,7 @@
+   "static_directory": "assistant_static",
+   "gpu_index": 1,
+   "public_path": "/human-scale-chatbot-education",
+-  "default_review_mode": "fusion",
++  "default_review_mode": "light",
+   "public_result_fields": [
+     "final_answer",
+     "seconds",

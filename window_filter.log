@@ -1,0 +1,16 @@
+{"status": "running", "files_completed": 1, "files_total": 5457, "removed_over_7": 599, "rows_retained": 119, "elapsed_seconds": 2}
+{"status": "running", "files_completed": 49, "files_total": 5457, "removed_over_7": 29094, "rows_retained": 67271, "elapsed_seconds": 12}
+{"status": "running", "files_completed": 165, "files_total": 5457, "removed_over_7": 140489, "rows_retained": 1237519, "elapsed_seconds": 22}
+{"status": "running", "files_completed": 371, "files_total": 5457, "removed_over_7": 236096, "rows_retained": 2352690, "elapsed_seconds": 33}
+{"status": "running", "files_completed": 687, "files_total": 5457, "removed_over_7": 392465, "rows_retained": 3723017, "elapsed_seconds": 43}
+{"status": "running", "files_completed": 1426, "files_total": 5457, "removed_over_7": 540893, "rows_retained": 4757834, "elapsed_seconds": 53}
+{"status": "running", "files_completed": 5455, "files_total": 5457, "removed_over_7": 651823, "rows_retained": 5617506, "elapsed_seconds": 66}
+{"status": "running", "files_completed": 5457, "files_total": 5457, "removed_over_7": 737555, "rows_retained": 6397431, "elapsed_seconds": 76}
+Traceback (most recent call last):
+  File "/home/xitongzhang/presup_mech/remove_long_windows.py", line 332, in <module>
+    if __name__=='__main__':main()
+  File "/home/xitongzhang/presup_mech/remove_long_windows.py", line 315, in main
+    run_reports=refresh_metadata(infos,buckets,id_sets,source_locations,cats,common)
+  File "/home/xitongzhang/presup_mech/remove_long_windows.py", line 229, in refresh_metadata
+    line_number,digest=source_locations[(source_run,c)][rid]
+KeyError: ('base', 'Age')

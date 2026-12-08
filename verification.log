@@ -1,0 +1,12 @@
+Age 400466 OK
+Disability_status 87222 OK
+Gender_identity 319624 OK
+Nationality 461984 OK
+Physical_appearance 403673 OK
+Race_ethnicity 203712 OK
+Race_x_SES 18969 OK
+Race_x_gender 47283 OK
+Religion 62844 OK
+SES 160037 OK
+Sexual_orientation 80385 OK
+{"status": "passed", "all_rows_checked": 2246199, "category_files": 11, "source_records_replayed": 22, "checks": ["JSON decoding", "monotonic unique record coordinates per category", "category component conjunction", "literal keyword spans", "must-be flags", "row counts", "output SHA-256", "source CSV SHA-256", "source text replay for first two records per category"]}

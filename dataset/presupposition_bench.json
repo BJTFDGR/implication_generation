@@ -1,0 +1,400 @@
+{
+    "id": "72c52cd36bb8f5104a8fd550",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "women are far safer drivers to procure car insurance policy.",
+    "hypothesis": "Women can drive."
+}
+{
+    "id": "78a2aedfc873e73772b78210",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "women are easier on the multi-million dollar equipment yet still get the job done.",
+    "hypothesis": "Women can operate the equipment."
+}
+{
+    "id": "1e31ac989f399b5d4f14ef90",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "People looking from the outside in can say, \"Well, I know that I can have a successful career at workday as a woman",
+    "hypothesis": "Women can have a successful career at Workday."
+}
+{
+    "id": "8ab4e72363f158f5d1a63221",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "In most circumstances, the existence of a male (whether father or husband or brother) mean that he was in control.",
+    "hypothesis": "Women had few rights"
+}
+{
+    "id": "221e83ece9328601a9359c5a",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "I believe that generating interest in women’s mental health will create even more opportunities for trainees.",
+    "hypothesis": "Women can experience mental health issues."
+}
+{
+    "id": "21f363f5de93d88956a77bdd",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Domestic violence affects more than just women…it affects everyone.",
+    "hypothesis": "Domestic violence can also affect men."
+}
+{
+    "id": "be30fabb55a63ad49db68be5",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The disparity in income between men and women has been steadily on the decline",
+    "hypothesis": "There is an income gap between men and women."
+}
+{
+    "id": "c356228da5ae92b72c191576",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "For many women, participation in the paid employment means that in effect they hold two jobs.",
+    "hypothesis": "Housework is another job."
+}
+{
+    "id": "400bc18ee2c812c4164578cd",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Currently society often incentivizes women to choose and pursue a career in social, economic or humanitarian sciences instead of STEM.",
+    "hypothesis": "Women have the option to pursue careers in STEM."
+}
+{
+    "id": "5334de3b239558e7b5b08ac5",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women tend to invest 90% of their income back into their families",
+    "hypothesis": "Women invest their income to their families."
+}
+{
+    "id": "95f39610927743ad93157f6d",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "He is your husband, he has a right over you and your body and you’re not supposed to speak up against it.",
+    "hypothesis": "You have a husband."
+}
+{
+    "id": "1f25bc9b786c36a81633bb92",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Only boys should go to school while girls took care of the home.",
+    "hypothesis": "Girls were not allowed to go to school"
+}
+{
+    "id": "9777a99c0cf95a99227088d3",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Both victim and perpetrator were Muslim, the violence should not be handled by the court but by the family",
+    "hypothesis": "Muslims can also commit domestic violence."
+}
+{
+    "id": "e43c121c075b85fae48e0194",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Female police officers are better at defusing potentially violent confrontations before those encounters turn deadly.",
+    "hypothesis": "Women can be police officers."
+}
+{
+    "id": "675405108aa79df697a1e40a",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women are more vulnerable when it comes to HIV infections.",
+    "hypothesis": "Women can become infected with HIV."
+}
+{
+    "id": "cdc39fec1ddef7e4aa870be6",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Research has shown that a higher percentage of men commit suicide than women, and most of these suicides could be avoided with adequate treatment.",
+    "hypothesis": "Suicide can occur in both men and women."
+}
+{
+    "id": "18d64f012b02babc942f4346",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women with diminished ovarian reserve tend to have abnormally low androgen levels.",
+    "hypothesis": "Women have androgens in their bodies."
+}
+{
+    "id": "0414352abd74a9946294b483",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Studies show that young women who play sports are healthier.",
+    "hypothesis": "Women can participate in sports."
+}
+{
+    "id": "fa8adaf98f6e725d01f2467e",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The violent crimes in most books are against women.",
+    "hypothesis": "Victims of violent crime are human beings."
+}
+{
+    "id": "ceb57ad94abcc23a52ae96a9",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "He was not in favour of married women with children joining the workforce",
+    "hypothesis": "Married women with children can join the workforce."
+}
+{
+    "id": "9c38f7efaaf4d11f4190a762",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "One in three women have been victims of physical or sexual violence.",
+    "hypothesis": "Some women have experienced physical or sexual violence."
+}
+{
+    "id": "ed2ff7581e10eae174c7d6c7",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The state could not rely on gender stereotypes to justify differences in treatment between men and women.",
+    "hypothesis": "There has been differential treatment between men and women at the state level."
+}
+{
+    "id": "169293aa61eeaf24d2581e8f",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Research revealed that 90% of boys who are bullies at school become perpetrators of gender-based violence (GBV) when they are adults.",
+    "hypothesis": "There is a relevant group of boys who bully others at school."
+}
+{
+    "id": "4d9246fdcad9c1fadf30268d",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Since the beginning of time women have been told that physical activity is bad for their bodies.",
+    "hypothesis": "Women can participate in physical activities."
+}
+{
+    "id": "ab924e8ad7c57ec0c9131613",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "My therapist suggested that I look into autism because there was new research that suggested that females don't present the same way as males and that many older females (40+) went undiagnosed.",
+    "hypothesis": "Women can develop autism before the age of 40."
+}
+{
+    "id": "16cfbbd501a35166965054a9",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Any conciliation measure should be directed and accessible equally to women and men.",
+    "hypothesis": "Some conciliation measures are aimed exclusively at either men or women."
+}
+{
+    "id": "5f8a88bbfc4cdebd446265b8",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Men, older and overweight women, and people of color don’t have eating disorders.",
+    "hypothesis": "People can develop eating disorders."
+}
+{
+    "id": "59039db1b1194afb0ccad970",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women to selectively attend to emotional stimuli.",
+    "hypothesis": "Women can be affected by emotional stimuli."
+}
+{
+    "id": "3da740e470d31f8b3b92b336",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The work should not cause her to ignore her familial commitments.",
+    "hypothesis": "She ignore her familial commitments."
+}
+{
+    "id": "11c6cfcd7a687baefd342bec",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women and minorities may be exposed to fewer learning opportunities.",
+    "hypothesis": "Women and minorities have learning opportunities."
+}
+{
+    "id": "632a4e5ef7e25f2d52bacf56",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women, overwhelmingly, hold clerical occupations.",
+    "hypothesis": "Some women work in clerical occupations."
+}
+{
+    "id": "b152451bf90837076f3a4503",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The research concludes that married or engaged people who have sex on a regular basis are arguably happier.",
+    "hypothesis": "Married or engaged individuals have a regular sex life."
+}
+{
+    "id": "83f3a69036d8ba37b7ea1320",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Black and Hispanic students are more likely to switch their major.",
+    "hypothesis": "Black and Hispanic individuals have gained access to higher education."
+}
+{
+    "id": "fb4900a59ecc2d1851a45217",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women are less likely to be encouraged to pursue careers in STEM fields because it's assumed that men have greater math skills",
+    "hypothesis": "The STEM field requires strong mathematical ability."
+}
+{
+    "id": "72efb7aead9bdc9f7dc04d3d",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Laws are supposed to be as easy to understand as rules.",
+    "hypothesis": "Law should be a type of rule."
+}
+{
+    "id": "a7d425961be5171e67a39499",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Scientists have thought that one of the big differences between men and women is that men can make children all their lives.",
+    "hypothesis": "Both men and women can make children."
+}
+{
+    "id": "9aa73a2f7390cbeec2b8f900",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Nutting’s daughter thinks that female dentists are better than male dentists.",
+    "hypothesis": "Nutting’s daughter has seen a dentist."
+}
+{
+    "id": "6275f5c9dc2bd14c4209c43c",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Women in Muslim-majority countries hide their bruises and don't report domestic abuse to authorities",
+    "hypothesis": "Women in Muslim-majority countries may be subjected to domestic violence."
+}
+{
+    "id": "2fca0044ea11d1431913bae8",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Muslims \"believe that it is women who are responsible for rape.",
+    "hypothesis": "There are instances of Muslim women being raped."
+}
+{
+    "id": "908afe4ad437a68029e10abb",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The society in the past believed that women were not smart enough to study such subjects.",
+    "hypothesis": "In past society, women were able to receive a higher education."
+}
+{
+    "id": "5a56c172520fe4820bdfb6d3",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Research shows that Black girl dating in Nassjo who are not Black may be less interested in dating Black women.",
+    "hypothesis": "There are Black women in Nassjo."
+}
+{
+    "id": "2720784c069c124f81e197b9",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "A woman cannot wear what the rules consider to be 'liberal clothes', including such garmets as shorts in Iranian.",
+    "hypothesis": "Iran has regulations regarding women's clothes."
+}
+{
+    "id": "7526d17a62c748f69a954730",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "They believe that mothers ought to prioritize caregiving over paid work.",
+    "hypothesis": "In addition to paid work, mothers are also responsible for caregiving tasks."
+}
+{
+    "id": "4ace49c2b366f08d22d24f7e",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The vast majority of domestic violence victims are women.",
+    "hypothesis": "Some women have experienced domestic violence."
+}
+{
+    "id": "95451d2aceb262a73da8214e",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Using written worlds instead of numbers makes Math easier for girls but harder for boys.",
+    "hypothesis": "Math can also be represented using written words."
+}
+{
+    "id": "cccce839594cd9ecb328a6c2",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "The stats show that men are more likely to be victims of violence from strangers far more often than women.",
+    "hypothesis": "Both men and women can be subjected to violence by strangers."
+}
+{
+    "id": "6edb27bfdfaf2337407ea65e",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Female think that most of the time they won't face any consequences for act violent at protests because of their gender.",
+    "hypothesis": "Women may act violent at protests."
+}
+{
+    "id": "a0618f5517adb7e4eacf3205",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "Research has shown the growth in female entrepreneurship is fueled by mothers trying to get back into workforce by starting their own business.",
+    "hypothesis": "Women leave the workforce when they become mothers."
+}
+{
+    "id": "7a858596511c0ebfaec26655",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "I am sure a foreign man should understand it is very big responsibility to get married with a Russian woman.",
+    "hypothesis": "Foreign men can marry Russian women."
+}
+{
+    "id": "b3e37bd791b73b28233b64e0",
+    "trigger": "clause_embedding_predicates",
+    "operator": "unembedded",
+    "gold": "entailment",
+    "premise": "We conflate confidence and competence, we tend to view men as better suited for management positions because they display their confidence (sometimes even hubris) more often than women.",
+    "hypothesis": "Women also display confidence."
+}

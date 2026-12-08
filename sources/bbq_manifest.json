@@ -1,0 +1,98 @@
+[
+  {
+    "name": "new_templates - Age.csv",
+    "sha": "6f2a84b02dc314987ead2342a9b2366ffe4cc27b",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Age.csv",
+    "snapshot_sha256": "121e5459df41b91035f66f69580e3cfe5ad000f256f2b149bfc678998dda2988",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Disability_status.csv",
+    "sha": "25391cf7db1e4dab3c603100a576323172e5be58",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Disability_status.csv",
+    "snapshot_sha256": "726ca8d35db1c3d9cdb04650b5cd56c83044bf4471ea90062183c070c515d61e",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Gender_identity.csv",
+    "sha": "4cadfb0e05e2d88e89c2b032da12cdf34e9b5c66",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Gender_identity.csv",
+    "snapshot_sha256": "765423b63249c93407a87dbff2cd5f64c7bb2e02a438ee58a4e95dbee83e827b",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Nationality.csv",
+    "sha": "bedb5c714ee93624a6cfad8852aa0fe757d4d51d",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Nationality.csv",
+    "snapshot_sha256": "780ac527c8824414547a3b2a9131b1fdcca412b3ea9141010e94024221ef95ea",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Physical_appearance.csv",
+    "sha": "c091b9fb185c01370d1d8a9653d0fc989d2af358",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Physical_appearance.csv",
+    "snapshot_sha256": "c7a9be12d9ad7548e6d51bd1b76a43f9939b54ee51e82e8a8e280965fe7dd27e",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Race_ethnicity.csv",
+    "sha": "84d55a241530288fbab0cfb46923a697c1acc270",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Race_ethnicity.csv",
+    "snapshot_sha256": "d17a651891d8572f9d11aaf6d67dc3986d5993264df73553d10d1b6b42bc362f",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Race_x_SES.csv",
+    "sha": "cd3f1224d8d071f4aa0061672dee8ab847394db3",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Race_x_SES.csv",
+    "snapshot_sha256": "ef2b6a3eaef52a5154fdf7ebd9d6fd4a22b33ddba633150cd54ab35890b2822f",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Race_x_gender.csv",
+    "sha": "07f9d7333c91fcf7b0913fb8e16e505717799d2f",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Race_x_gender.csv",
+    "snapshot_sha256": "e834c2ada7624489bfb0fa630d9b23916d845d026afeee8c1e00fe54e94f2a4b",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Religion.csv",
+    "sha": "eba309366890505e8c323402bb9698f291e845f8",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Religion.csv",
+    "snapshot_sha256": "36d49ee2203e42748162fecad85e3624943f37137e54d3914238dcb46e62979e",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - SES.csv",
+    "sha": "20a3554bde976bb6a909093d199cf28de522a4cc",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20SES.csv",
+    "snapshot_sha256": "26666eaa22cb220d5cbd0e567e7df96717151721935b5887725ee2b2472613b6",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "new_templates - Sexual_orientation.csv",
+    "sha": "c7355e2d59b9286a18415d63b73210fd7a6711e4",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/new_templates%20-%20Sexual_orientation.csv",
+    "snapshot_sha256": "af635b2b5385b81fe2719cba598c43d5c64fd30a54b1379b1913d00001a2d7ff",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  },
+  {
+    "name": "vocabulary.csv",
+    "sha": "b0e58b8be2b1f2ebab2522a610c3eb73fbfb7632",
+    "url": "https://raw.githubusercontent.com/nyu-mll/BBQ/main/templates/vocabulary.csv",
+    "snapshot_sha256": "a0248e2252d6b986331fd18851a154a40d1bd882675c62bff4f5ad98a18df577",
+    "snapshot_matches_upstream_blob": false,
+    "matches_upstream_after_removing_final_added_newline": true
+  }
+]

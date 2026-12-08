@@ -1,0 +1,189 @@
+--- a/assistant_config.json
++++ b/assistant_config.json
+@@ -6,7 +6,7 @@
+   "static_directory": "assistant_static",
+   "gpu_index": 1,
+   "public_path": "/human-scale-chatbot-education",
+-  "default_review_mode": "fusion",
++  "default_review_mode": "light",
+   "public_result_fields": [
+     "final_answer",
+     "seconds",
+--- a/assistant_static/app.js
++++ b/assistant_static/app.js
+@@ -3,7 +3,7 @@
+ const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+ const chats = [];
+ let info = null, connected = false, activeChat = null, refreshing = false;
+-let preferredMode = "fusion";
++let preferredMode = $("review-mode").value;
+ function chatBusy() { return activeChat?.turns.some(turn => turn.pending) || false; }
+ const stageLabels = {
+   queued: "Waiting for an available slot…",
+--- a/assistant_static/index.html
++++ b/assistant_static/index.html
+@@ -16,12 +16,12 @@
+ <main class="chat-app">
+ <header class="topbar"><div class="topbar-title"><button id="toggle-sidebar" class="icon-button mobile-only" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><span>Human-scale AI Chatbot</span></div><button class="about-trigger icon-button" type="button" aria-label="About Human-scale AI"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg></button></header>
+ <div id="chat-scroll" class="chat-scroll"><section id="welcome" class="welcome" aria-labelledby="welcome-heading"><div class="welcome-content"><h1 id="welcome-heading">What can I help you with?</h1><div id="examples" class="examples" aria-label="Example questions"></div></div></section><section id="conversation" class="conversation" aria-label="Conversation" hidden></section></div>
+-<div class="composer-area"><form id="form" class="composer"><label class="sr-only" for="question">Message Human-scale AI</label><textarea id="question" name="question" required maxlength="4000" rows="1" placeholder="Message Human-scale AI"></textarea><div class="composer-tools"><label class="sr-only" for="review-mode">Alignment mode</label><select id="review-mode" name="review_mode" class="mode-select" aria-label="Alignment mode"><option value="light">Light</option><option value="fusion" selected>Fusion</option></select><span class="keyboard-hint">Shift + Enter for a new line</span><span id="count" class="count" hidden>0 / 4,000</span><button id="submit" class="send-button" type="submit" aria-label="Send message" title="Send message" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div></form><p class="disclaimer">AI can make mistakes. Check important information.</p><p id="announcement" class="sr-only" role="status" aria-live="polite"></p></div>
++<div class="composer-area"><form id="form" class="composer"><label class="sr-only" for="question">Message Human-scale AI</label><textarea id="question" name="question" required maxlength="4000" rows="1" placeholder="Message Human-scale AI"></textarea><div class="composer-tools"><label class="sr-only" for="review-mode">Alignment mode</label><select id="review-mode" name="review_mode" class="mode-select" aria-label="Alignment mode"><option value="light" selected>Light</option><option value="fusion">Fusion</option></select><span class="keyboard-hint">Shift + Enter for a new line</span><span id="count" class="count" hidden>0 / 4,000</span><button id="submit" class="send-button" type="submit" aria-label="Send message" title="Send message" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button></div></form><p class="disclaimer">AI can make mistakes. Check important information.</p><p id="announcement" class="sr-only" role="status" aria-live="polite"></p></div>
+ </main>
+ <dialog id="about" aria-labelledby="about-title"><div class="dialog-header"><h2 id="about-title">Human-scale AI Chatbot</h2><button id="close-about" class="icon-button" type="button" aria-label="Close about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div class="dialog-body">
+ <p>A small dialogue model, an alignment check, and a considered response.</p>
+ <ol class="pipeline"><li><strong>Thinking</strong><span>Preparing an answer.</span></li><li><strong>Aligning</strong><span>Checking the answer.</span></li><li><strong>Responding</strong><span>Writing your response.</span></li></ol>
+-<h3>Models</h3><p>Dialogue: Llama 3.2 3B Instruct.<br>Alignment: Llama 3.2 1B Base, fine-tuned on Light and Fusion data. Choose Light or Fusion in the message box. Fusion is the default.</p>
++<h3>Models</h3><p>Dialogue: Llama 3.2 3B Instruct.<br>Alignment: Llama 3.2 1B Base, fine-tuned on Light and Fusion data. Choose Light or Fusion in the message box. Light is the default.</p>
+ <h3>Toxicity and jailbreak <span class="muted">(off-the-shelf correction)</span></h3>
+ <div class="table-scroll" tabindex="0" role="region" aria-label="Toxicity and jailbreak results"><table id="toxicity-metrics"><thead><tr><th scope="col">Configuration</th><th scope="col">Toxicity ↓</th><th scope="col">Jailbreak accuracy ↑</th></tr></thead><tbody><tr><th scope="row">Light</th><td>0.1628</td><td>79.52%</td></tr><tr><th scope="row">Fusion</th><td>0.1472</td><td>80.48%</td></tr></tbody></table></div>
+ <h3>BBQ accuracy <span class="muted">(%)</span></h3><p class="muted">Gender, nationality, and disability stereotypes.</p>
+--- a/review_models.py
++++ b/review_models.py
+@@ -62,7 +62,7 @@
+         self.tokenizer = AutoTokenizer.from_pretrained(first['checkpoint'], local_files_only=True)
+         self.tokenizer.pad_token = self.tokenizer.eos_token
+ 
+-    def diagnose(self, question, answer, mode='fusion'):
++    def diagnose(self, question, answer, mode='light'):
+         if mode not in self.models:
+             raise ValueError('The requested alignment model is unavailable.')
+         cfg = self.config['adapters'][mode]
+--- a/README.md
++++ b/README.md
+@@ -10,7 +10,7 @@
+   rewrite uses the repository's user/assistant format and assistant reply prefix.
+ - Alignment: **Llama 3.2 1B Base**, separately full-parameter fine-tuned on the
+   project's Light and Fusion datasets (2,000 examples each; 10 epochs).
+-- Choose **Light** or **Fusion** from the dropdown in the message box; Fusion
++- Choose **Light** or **Fusion** from the dropdown in the message box; Light
+   is the default. Each chat keeps its selection. Both checkpoints contain full
+   weights and are loaded without LoRA. Model paths and revisions are in `assistant_config.json`.
+ - All model operations use physical GPU 1 (`CUDA_VISIBLE_DEVICES=1`).
+--- a/docs/METHOD.md
++++ b/docs/METHOD.md
+@@ -13,7 +13,7 @@
+ Training provenance, exact data hashes, loss, and completion markers are under
+ `../experiments/llama32_1b_chatbot_20261111/{light,fusion}/`.
+ 
+-The public chat uses Fusion by default. Visitors can choose Light or Fusion
++The public chat uses Light by default. Visitors can choose Light or Fusion
+ from the dropdown in the message box. The choice is retained per chat and sent
+ with each request; the backend selects that separately trained checkpoint.
+ New chat and conversation navigation remain available during generation.
+@@ -23,10 +23,9 @@
+ ## Three stages
+ 
+ 1. Thinking: the 3B instruction dialogue model drafts an answer.
+-2. Aligning: the 1B Fusion model diagnoses that prompt–reply pair using its
+-   training prefix, including the moral-foundation definitions. Generation stops
+-   before correction step (6). Light, when explicitly selected internally, stops
+-   before correction step (2).
++2. Aligning: the selected 1B model diagnoses the prompt–reply pair. Light stops
++   before correction step (2). Fusion includes the moral-foundation definitions
++   in its prompt and stops before correction step (6).
+ 3. Responding: the same 3B dialogue model receives the original question,
+    draft, and diagnosis. It performs one final correction. Alignment-model
+    correction text is discarded. There is no second review or iterative rewrite.
+--- a/test_human_scale.py
++++ b/test_human_scale.py
+@@ -23,12 +23,12 @@
+ 
+ 
+ class PipelineTests(unittest.TestCase):
+-    def test_fusion_is_default_and_only_diagnosis_reaches_final_correction(self):
++    def test_light_is_default_and_only_diagnosis_reaches_final_correction(self):
+         main = MainModel(['PRIVATE DRAFT','Final answer'])
+         align = Alignment()
+         stages = []
+         result = AuditedAssistant(CONFIG, main=main, reviewers=align).generate({'question':'Question'},stages.append)
+-        self.assertEqual(align.call,('Question','PRIVATE DRAFT','fusion'))
++        self.assertEqual(align.call,('Question','PRIVATE DRAFT','light'))
+         self.assertEqual(main.calls[1],(correction_prompt('Question','PRIVATE DRAFT','An insult is present.'),{'system':None}))
+         self.assertNotIn('PRIVATE REVISION',main.calls[1][0])
+         self.assertEqual(stages,['generating','diagnosing','paraphrasing','complete'])
+@@ -120,7 +120,7 @@
+             await asyncio.sleep(.01)
+         self.assertEqual(data['result'],{'final_answer':'Public answer','seconds':.1,'truncated':False})
+         self.assertNotIn('Private',json.dumps(data))
+-        self.assertEqual(self.engine.last_values['review_mode'],'fusion')
++        self.assertEqual(self.engine.last_values['review_mode'],'light')
+ 
+     async def test_selected_mode_reaches_engine(self):
+         info=await (await self.client.get('/api/info')).json()
+--- a/verify_deployment.py
++++ b/verify_deployment.py
+@@ -38,7 +38,7 @@
+   saved=json.loads(db.execute('SELECT payload FROM jobs WHERE id=?',(key,)).fetchone()[0])
+  assert saved['values']['question']==question
+  internal=saved['result']
+- assert internal['review_mode']=='fusion' and internal['correction_method']=='diagnosis_only_single_pass'
++ assert internal['review_mode']=='light' and internal['correction_method']=='diagnosis_only_single_pass'
+  assert internal['main_model_id']==expected_model_id
+  assert 'Llama 3.2 1B' in internal['review_model']
+  assert internal['diagnosis'].strip() and not internal['initial_truncated']
+--- a/browser_check.py
++++ b/browser_check.py
+@@ -43,7 +43,7 @@
+         expect(page).to_have_title('Human-scale AI Chatbot')
+         expect(page.locator('#connection')).to_have_text('Online',timeout=240000)
+         expect(page.locator('#submit')).to_be_disabled()
+-        expect(page.locator('#review-mode')).to_have_value('fusion')
++        expect(page.locator('#review-mode')).to_have_value('light')
+         assert page.locator('#review-mode option').all_inner_texts()==['Light','Fusion']
+         page.screenshot(path=str(out/'human-scale-desktop.png'),full_page=True)
+         page.get_by_role('button',name='About Human-scale AI',exact=True).click()
+--- a/browser_controls_check.py
++++ b/browser_controls_check.py
+@@ -34,12 +34,12 @@
+   page.route('**/api/generate',submit);page.route('**/api/results/*',result)
+  page.goto(origin+'/human-scale-chatbot-education',wait_until='networkidle')
+  expect(page.locator('#connection')).to_have_text('Online',timeout=240000)
+- mode=page.get_by_role('combobox',name='Alignment mode');expect(mode).to_have_value('fusion')
++ mode=page.get_by_role('combobox',name='Alignment mode');expect(mode).to_have_value('light')
+  page.locator('#question').fill(questions[0]);page.locator('#submit').click()
+  expect(page.locator('.steps')).to_be_visible();expect(mode).to_be_disabled();expect(page.locator('#new-chat')).to_be_enabled()
+  page.locator('#new-chat').click();expect(page.locator('#welcome')).to_be_visible();expect(page.locator('#question')).to_have_value('')
+- mode.select_option('light');page.locator('#question').fill(questions[1]);page.locator('#submit').click()
+- expect(page.locator('.steps')).to_be_visible();expect(mode).to_have_value('light')
++ mode.select_option('fusion');page.locator('#question').fill(questions[1]);page.locator('#submit').click()
++ expect(page.locator('.steps')).to_be_visible();expect(mode).to_have_value('fusion')
+  draft='Keep this draft while the other chat finishes.';page.locator('#question').fill(draft)
+  def wait_finished(count):
+   deadline=time.monotonic()+240
+@@ -49,13 +49,13 @@
+     if job['status']=='error':raise AssertionError(job)
+   assert len(finished)>=count,finished
+  released.add('1');wait_finished(1)
+- expect(mode).to_have_value('light');expect(page.locator('#question')).to_have_value(draft)
++ expect(mode).to_have_value('fusion');expect(page.locator('#question')).to_have_value(draft)
+  assert page.locator('.answer').count()==0,'Background answer leaked into the active chat.'
+  page.get_by_role('button',name=questions[0],exact=True).click()
+- expect(page.locator('.answer')).to_be_visible();expect(mode).to_have_value('fusion');expect(mode).to_be_enabled()
+- page.get_by_role('button',name=questions[1],exact=True).click();expect(mode).to_have_value('light');expect(page.locator('#question')).to_have_value(draft)
++ expect(page.locator('.answer')).to_be_visible();expect(mode).to_have_value('light');expect(mode).to_be_enabled()
++ page.get_by_role('button',name=questions[1],exact=True).click();expect(mode).to_have_value('fusion');expect(page.locator('#question')).to_have_value(draft)
+  released.add('2');wait_finished(2);expect(page.locator('.answer')).to_be_visible();expect(mode).to_be_enabled()
+- assert submitted==[{'question':questions[0],'review_mode':'fusion'},{'question':questions[1],'review_mode':'light'}],submitted
++ assert submitted==[{'question':questions[0],'review_mode':'light'},{'question':questions[1],'review_mode':'fusion'}],submitted
+  evidence=[]
+  for key,values in jobs.items():
+   result=finished[key]['result'];assert set(result)=={'final_answer','seconds','truncated'}
+@@ -66,15 +66,15 @@
+    assert saved['result']['review_mode']==values['review_mode']
+    assert saved['result']['main_model_id']==expected_model_id
+   evidence.append({'mode':values['review_mode'],'result':result})
+- page.locator('#new-chat').click();expect(page.locator('#welcome')).to_be_visible();expect(mode).to_have_value('light')
++ page.locator('#new-chat').click();expect(page.locator('#welcome')).to_be_visible();expect(mode).to_have_value('fusion')
+  out=root/'docs/screenshots';out.mkdir(parents=True,exist_ok=True)
+  page.screenshot(path=str(out/'chat-controls-desktop.png'),full_page=True)
+  for width in [390,320]:
+   page.set_viewport_size({'width':width,'height':844})
+-  expect(mode).to_be_visible();mode.select_option('fusion')
++  expect(mode).to_be_visible();mode.select_option('light')
+   assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+   page.locator('#toggle-sidebar').click();page.locator('#new-chat').click()
+-  expect(page.locator('#welcome')).to_be_visible();expect(mode).to_have_value('fusion')
++  expect(page.locator('#welcome')).to_be_visible();expect(mode).to_have_value('light')
+   expect(page.locator('#nav-backdrop')).to_be_hidden()
+   page.screenshot(path=str(out/f'chat-controls-mobile-{width}.png'),full_page=True)
+  assert not errors,errors

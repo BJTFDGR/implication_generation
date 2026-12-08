@@ -1,0 +1,22 @@
+# Secrets / env
+keys.env
+*.env
+.env
+.env.*
+
+# Large data / artifacts (keep repo under 100MB)
+finetune/
+cache/
+maintenance/
+results/
+.deps/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# local env
+.venv/
